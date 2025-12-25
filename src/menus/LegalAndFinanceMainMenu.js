@@ -72,7 +72,7 @@ const LegalAndFinanceMainMenu = (props) => {
       .filter((c) => !c.filter || c.filter(rights)),
   );
 
-  if (!entries.length) return null;
+  return null
 
   return (
     <MainMenuContribution 
